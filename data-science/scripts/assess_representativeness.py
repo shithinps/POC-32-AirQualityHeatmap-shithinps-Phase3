@@ -9,7 +9,6 @@ OUT_JSON = Path("data-science/outputs/representativeness_assessment.json")
 OUT_MD = Path("docs/REPRESENTATIVENESS_ASSESSMENT.md")
 
 def main():
-    df = pd.read_csv(SOURCE)
     df_sample = pd.read_csv(SAMPLE)
     prof = json.loads(PROFILE.read_text(encoding="utf-8"))
     cat_dist = prof["categorical_and_status_coverage"]["category_distribution"]
