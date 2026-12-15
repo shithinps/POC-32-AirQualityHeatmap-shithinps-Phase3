@@ -59,7 +59,9 @@
     "allowed_values": [
       "good",
       "moderate",
+      "unhealthy_for_sensitive_groups",
       "unhealthy",
+      "very_unhealthy",
       "hazardous"
     ]
   },
