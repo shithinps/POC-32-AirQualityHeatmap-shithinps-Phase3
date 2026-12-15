@@ -117,7 +117,8 @@ def main():
         if not isinstance(pub_records, list) or len(pub_records) != row_count:
             errors.append("Published JSON record count does not match canonical CSV")
         else:
-            for idx, rec in enumerate(pub_records):
+            expected_records = json.loads(df.to_json(orient="records"))
+            for idx, (rec, exp) in enumerate(zip(pub_records, expected_records)):
                 if list(rec.keys()) != list(df.columns):
                     errors.append(f"Published JSON keys mismatch at row {idx}")
                     break
@@ -130,6 +131,9 @@ def main():
                         break
                 if rec.get("related_entity_id") is not None:
                     errors.append("Null handling error: empty related_entity_id must serialize as JSON null")
+                    break
+                if rec != exp:
+                    errors.append(f"Published JSON record value mismatch against canonical CSV at row {idx}")
                     break
 
         profile = {
