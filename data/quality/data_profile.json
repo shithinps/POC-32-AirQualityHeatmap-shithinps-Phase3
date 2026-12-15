@@ -1,0 +1,41 @@
+{
+  "row_count": 1800,
+  "column_count": 20,
+  "countries_count": 14,
+  "cities_count": 20,
+  "aqi_status_distribution": {
+    "unhealthy": 1015,
+    "unhealthy_for_sensitive_groups": 303,
+    "moderate": 241,
+    "very_unhealthy": 155,
+    "good": 86
+  },
+  "pm25_summary": {
+    "min": 5.0,
+    "mean": 78.7,
+    "median": 72.75,
+    "max": 236.8
+  },
+  "null_counts": {
+    "record_id": 0,
+    "record_type": 0,
+    "observed_at": 0,
+    "entity_id": 0,
+    "related_entity_id": 1800,
+    "entity_name": 0,
+    "category": 0,
+    "subcategory": 0,
+    "status": 0,
+    "stage": 0,
+    "metric_name": 0,
+    "metric_value": 0,
+    "metric_unit": 0,
+    "text_value": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "source_name": 0,
+    "source_record_id": 0,
+    "is_synthetic": 0,
+    "data_version": 0
+  }
+}

@@ -2,9 +2,22 @@ venv/
 node_modules/
 frontend/node_modules/
 frontend/.next/
-data/
 *.mp4
 *.pkl
 *.xlsx
 repomix-output.xml
 repomix-output.txt
+
+# Phase 3: ignore raw runtime file if unneeded, but allow governed canonical data package
+!data/
+!data/README.md
+!data/manifest.json
+!data/schema.json
+!data/source-sample/
+!data/source-sample/source_sample.csv
+!data/canonical/
+!data/canonical/intelligence_data.csv
+!data/published/
+!data/published/intelligence_data.json
+!data/quality/
+!data/quality/*

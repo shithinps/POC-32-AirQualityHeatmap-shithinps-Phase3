@@ -1,0 +1,11 @@
+{
+  "status": "FAIL",
+  "errors": [
+    "Column status has disallowed values: {'very_unhealthy', 'unhealthy_for_sensitive_groups'}",
+    "Invalid NaN found in published JSON at row 0, field related_entity_id",
+    "Null handling error: empty related_entity_id must serialize as JSON null"
+  ],
+  "canonical_row_count": 1800,
+  "canonical_column_count": 20,
+  "total_data_size_mb": 2.3307
+}
