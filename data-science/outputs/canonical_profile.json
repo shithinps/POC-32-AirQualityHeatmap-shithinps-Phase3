@@ -4,6 +4,7 @@
   "source_path": "data/canonical/intelligence_data.csv",
   "record_count": 1800,
   "column_count": 20,
+  "file_size_bytes": 526346,
   "file_size_mb": 0.502,
   "data_versions": [
     "1.0.0"

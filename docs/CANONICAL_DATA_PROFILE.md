@@ -18,7 +18,7 @@
 - **Unique Related Entities (`related_entity_id`):** 0 (intentionally nullable)
 
 ## Record-Type Distribution
-- `air_quality_station`: 1800 (100.0%)
+- `measurement`: 1800 (100.0%)
 
 ## Source Distribution
 - `fetch_air_quality_generator`: 1800 (100.0%)
@@ -58,7 +58,7 @@
 
 ## Date and Time Coverage
 - **Parseable Rate:** 100.0% (1800/1800)
-- **Earliest / Latest:** `2026-12-13T00:00:00+00:00` (1 unique date / 1 unique month — synthetic snapshot timestamp)
+- **Earliest / Latest:** `2026-12-13T00:00:00+00:00` (1 unique date / 1 unique month — synthetic snapshot generation timestamp)
 
 ## Category and Status Coverage
 ### Country Distribution (`category` — 14 Countries)
@@ -79,7 +79,7 @@
 | singapore | 80 | 4.44% |
 | australia | 79 | 4.39% |
 
-### EPA AQI Severity Distribution (`status` — 6 Tiers)
+### EPA AQI Severity Distribution (`status` — 5 Tiers)
 | Status | Record Count | Share |
 |---|---:|---:|
 | `unhealthy` | 1015 | 56.39% |
@@ -89,7 +89,7 @@
 | `good` | 86 | 4.78% |
 
 ### Lifecycle Stage Distribution (`stage`)
-- `active_monitoring`: 1,800 records (100.0%)
+- `active_monitoring`: 1800 (100.0%)
 
 ## Geographic Coverage
 - **Valid Coordinates:** 1800 / 1800 (0 invalid, 1800 unique pairs)
@@ -100,6 +100,6 @@
 - **Non-Null `text_value` Count:** 1800 (0 empty, 0 truncated, avg length 88.91 chars, max length 115 chars)
 
 ## Important Observations
-1. Cross-sectional synthetic spatial snapshot (`2026-12-13T00:00:00Z`) covering 1,800 unique stations across 14 countries and 63 cities.
-2. All 6 EPA AQI severity tiers (`good` through `hazardous`) are populated with 0 missing required fields.
-3. Single pollutant (`pm25` in `ug/m3`) and single lifecycle stage (`active_monitoring`) exist.
+1. Cross-sectional synthetic spatial snapshot (`2026-12-13T00:00:00+00:00`) covering 1800 unique stations across 14 countries and 20 cities.
+2. All 5 EPA AQI severity tiers are populated with 0 missing required fields.
+3. Single synthetic pollutant (`pm25` in `ug/m3`) and single lifecycle stage exist; longitudinal sensor history is absent.
