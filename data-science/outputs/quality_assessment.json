@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "blocking_issues_found": false,
+  "blocking_issue_count": 0,
+  "issues": [],
+  "source_sample_parity": true,
+  "published_json_value_parity": true,
+  "data_version": "1.0.0"
+}
