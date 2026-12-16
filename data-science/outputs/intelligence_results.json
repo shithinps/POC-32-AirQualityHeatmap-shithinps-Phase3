@@ -1,0 +1,1612 @@
+[
+  {
+    "result_id": "RES-0001",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:egypt",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 154.55,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 1,
+    "finding": "egypt ranks #1 of 14 countries with mean PM2.5 154.55 ug_m3 (median 156.6 ug_m3, n=87 stations, gap vs global mean +75.85 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 87,
+        "contribution": "4.83% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 156.6,
+        "contribution": "median rank #1"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 53,
+        "contribution": "60.92% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0002",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:china",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 121.49,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 2,
+    "finding": "china ranks #2 of 14 countries with mean PM2.5 121.49 ug_m3 (median 121.6 ug_m3, n=183 stations, gap vs global mean +42.79 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 183,
+        "contribution": "10.17% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 121.6,
+        "contribution": "median rank #2"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 24,
+        "contribution": "13.11% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0003",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:india",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 104.84,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 3,
+    "finding": "india ranks #3 of 14 countries with mean PM2.5 104.84 ug_m3 (median 94.8 ug_m3, n=445 stations, gap vs global mean +26.14 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 445,
+        "contribution": "24.72% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 94.8,
+        "contribution": "median rank #3"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 78,
+        "contribution": "17.53% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0004",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:united_arab_emirates",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 95.42,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 4,
+    "finding": "united_arab_emirates ranks #4 of 14 countries with mean PM2.5 95.42 ug_m3 (median 94.5 ug_m3, n=99 stations, gap vs global mean +16.72 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 99,
+        "contribution": "5.5% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 94.5,
+        "contribution": "median rank #4"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0005",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:mexico",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 87.63,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 5,
+    "finding": "mexico ranks #5 of 14 countries with mean PM2.5 87.63 ug_m3 (median 87.2 ug_m3, n=95 stations, gap vs global mean +8.93 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 95,
+        "contribution": "5.28% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 87.2,
+        "contribution": "median rank #5"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0006",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:south_korea",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 78.44,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 6,
+    "finding": "south_korea ranks #6 of 14 countries with mean PM2.5 78.44 ug_m3 (median 75.6 ug_m3, n=89 stations, gap vs global mean -0.26 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 89,
+        "contribution": "4.94% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 75.6,
+        "contribution": "median rank #6"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0007",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:brazil",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 67.44,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 7,
+    "finding": "brazil ranks #7 of 14 countries with mean PM2.5 67.44 ug_m3 (median 65.8 ug_m3, n=86 stations, gap vs global mean -11.26 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 86,
+        "contribution": "4.78% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 65.8,
+        "contribution": "median rank #7"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0008",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:united_states",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 58.22,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 8,
+    "finding": "united_states ranks #8 of 14 countries with mean PM2.5 58.22 ug_m3 (median 57.45 ug_m3, n=176 stations, gap vs global mean -20.48 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 176,
+        "contribution": "9.78% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 57.45,
+        "contribution": "median rank #8"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0009",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:france",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 41.78,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 9,
+    "finding": "france ranks #9 of 14 countries with mean PM2.5 41.78 ug_m3 (median 41.2 ug_m3, n=100 stations, gap vs global mean -36.92 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 100,
+        "contribution": "5.56% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 41.2,
+        "contribution": "median rank #9"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0010",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:united_kingdom",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 36.58,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 10,
+    "finding": "united_kingdom ranks #10 of 14 countries with mean PM2.5 36.58 ug_m3 (median 35.4 ug_m3, n=89 stations, gap vs global mean -42.12 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 89,
+        "contribution": "4.94% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 35.4,
+        "contribution": "median rank #10"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0011",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:singapore",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 36.54,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 11,
+    "finding": "singapore ranks #11 of 14 countries with mean PM2.5 36.54 ug_m3 (median 34.9 ug_m3, n=80 stations, gap vs global mean -42.16 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 80,
+        "contribution": "4.44% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 34.9,
+        "contribution": "median rank #11"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0012",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:japan",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 33.35,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 12,
+    "finding": "japan ranks #12 of 14 countries with mean PM2.5 33.35 ug_m3 (median 33.9 ug_m3, n=94 stations, gap vs global mean -45.35 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 94,
+        "contribution": "5.22% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 33.9,
+        "contribution": "median rank #12"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0013",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:germany",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 29.92,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 13,
+    "finding": "germany ranks #13 of 14 countries with mean PM2.5 29.92 ug_m3 (median 28.7 ug_m3, n=98 stations, gap vs global mean -48.78 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 98,
+        "contribution": "5.44% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 28.7,
+        "contribution": "median rank #13"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0014",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "country:australia",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "country_mean_pm25",
+    "result_value": 26.65,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 14,
+    "finding": "australia ranks #14 of 14 countries with mean PM2.5 26.65 ug_m3 (median 23.7 ug_m3, n=79 stations, gap vs global mean -52.05 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 79,
+        "contribution": "4.39% of snapshot"
+      },
+      {
+        "factor": "median_pm25",
+        "value": 23.7,
+        "contribution": "median rank #14"
+      },
+      {
+        "factor": "very_unhealthy_share",
+        "value": 0,
+        "contribution": "0.0% of country stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0015",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:new_delhi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 185.65,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 1,
+    "finding": "new_delhi (india) ranks #1 of 20 cities with mean PM2.5 185.65 ug_m3 (median 187.75 ug_m3, n=84 stations, gap vs country mean +80.80 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 84,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 106.94,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 78,
+        "contribution": "92.86% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0016",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:cairo",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 154.55,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 2,
+    "finding": "cairo (egypt) ranks #2 of 20 cities with mean PM2.5 154.55 ug_m3 (median 156.6 ug_m3, n=87 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 87,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 75.85,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 53,
+        "contribution": "60.92% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0017",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:beijing",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 140.64,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 3,
+    "finding": "beijing (china) ranks #3 of 20 cities with mean PM2.5 140.64 ug_m3 (median 139.3 ug_m3, n=80 stations, gap vs country mean +19.15 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 80,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 61.94,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 23,
+        "contribution": "28.75% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0018",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:mumbai",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 116.28,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 4,
+    "finding": "mumbai (india) ranks #4 of 20 cities with mean PM2.5 116.28 ug_m3 (median 115.4 ug_m3, n=92 stations, gap vs country mean +11.44 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 92,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 37.58,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0019",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:shanghai",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 106.62,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 5,
+    "finding": "shanghai (china) ranks #5 of 20 cities with mean PM2.5 106.62 ug_m3 (median 105.6 ug_m3, n=103 stations, gap vs country mean -14.87 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 103,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 27.91,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 1,
+        "contribution": "0.97% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0020",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:dubai",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 95.42,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 6,
+    "finding": "dubai (united_arab_emirates) ranks #6 of 20 cities with mean PM2.5 95.42 ug_m3 (median 94.5 ug_m3, n=99 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 99,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 16.72,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0021",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:mexico_city",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 87.63,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 7,
+    "finding": "mexico_city (mexico) ranks #7 of 20 cities with mean PM2.5 87.63 ug_m3 (median 87.2 ug_m3, n=95 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 95,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 8.93,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0022",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:chennai",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 86.82,
+    "result_unit": "ug_m3",
+    "result_category": "above_global_mean",
+    "priority_rank": 8,
+    "finding": "chennai (india) ranks #8 of 20 cities with mean PM2.5 86.82 ug_m3 (median 86.45 ug_m3, n=86 stations, gap vs country mean -18.02 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 86,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": 8.12,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0023",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:seoul",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 78.44,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 9,
+    "finding": "seoul (south_korea) ranks #9 of 20 cities with mean PM2.5 78.44 ug_m3 (median 75.6 ug_m3, n=89 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 89,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -0.26,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0024",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:bengaluru",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 72.73,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 10,
+    "finding": "bengaluru (india) ranks #10 of 20 cities with mean PM2.5 72.73 ug_m3 (median 71.1 ug_m3, n=93 stations, gap vs country mean -32.12 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 93,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -5.98,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0025",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:los_angeles",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 68.36,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 11,
+    "finding": "los_angeles (united_states) ranks #11 of 20 cities with mean PM2.5 68.36 ug_m3 (median 69.5 ug_m3, n=97 stations, gap vs country mean +10.14 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 97,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -10.35,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0026",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:kochi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 68.14,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 12,
+    "finding": "kochi (india) ranks #12 of 20 cities with mean PM2.5 68.14 ug_m3 (median 65.05 ug_m3, n=90 stations, gap vs country mean -36.70 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 90,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -10.56,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0027",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:são_paulo",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 67.44,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 13,
+    "finding": "são_paulo (brazil) ranks #13 of 20 cities with mean PM2.5 67.44 ug_m3 (median 65.8 ug_m3, n=86 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 86,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -11.26,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0028",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:new_york",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 45.77,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 14,
+    "finding": "new_york (united_states) ranks #14 of 20 cities with mean PM2.5 45.77 ug_m3 (median 48.4 ug_m3, n=79 stations, gap vs country mean -12.45 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 79,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -32.93,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0029",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:paris",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 41.78,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 15,
+    "finding": "paris (france) ranks #15 of 20 cities with mean PM2.5 41.78 ug_m3 (median 41.2 ug_m3, n=100 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 100,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -36.92,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0030",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:london",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 36.58,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 16,
+    "finding": "london (united_kingdom) ranks #16 of 20 cities with mean PM2.5 36.58 ug_m3 (median 35.4 ug_m3, n=89 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 89,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -42.12,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0031",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:singapore",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 36.54,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 17,
+    "finding": "singapore (singapore) ranks #17 of 20 cities with mean PM2.5 36.54 ug_m3 (median 34.9 ug_m3, n=80 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 80,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -42.16,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0032",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:tokyo",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 33.35,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 18,
+    "finding": "tokyo (japan) ranks #18 of 20 cities with mean PM2.5 33.35 ug_m3 (median 33.9 ug_m3, n=94 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 94,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -45.35,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0033",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:berlin",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 29.92,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 19,
+    "finding": "berlin (germany) ranks #19 of 20 cities with mean PM2.5 29.92 ug_m3 (median 28.7 ug_m3, n=98 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 98,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -48.78,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0034",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "city:sydney",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "city_mean_pm25",
+    "result_value": 26.65,
+    "result_unit": "ug_m3",
+    "result_category": "below_global_mean",
+    "priority_rank": 20,
+    "finding": "sydney (australia) ranks #20 of 20 cities with mean PM2.5 26.65 ug_m3 (median 23.7 ug_m3, n=79 stations, gap vs country mean +0.00 ug_m3).",
+    "evidence": [
+      {
+        "factor": "station_count",
+        "value": 79,
+        "contribution": "meets min_group_size >= 5"
+      },
+      {
+        "factor": "gap_vs_global_mean",
+        "value": -52.05,
+        "contribution": "ug_m3 vs 78.70 baseline"
+      },
+      {
+        "factor": "very_unhealthy_stations",
+        "value": 0,
+        "contribution": "0.0% of city stations"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0035",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "aqi_status:good",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "aqi_tier_station_count",
+    "result_value": 86,
+    "result_unit": "stations",
+    "result_category": "good",
+    "priority_rank": 1,
+    "finding": "EPA AQI tier 'good' accounts for 86 of 1,800 stations (4.78%), mean PM2.5 = 6.6 ug_m3.",
+    "evidence": [
+      {
+        "factor": "share_pct",
+        "value": 4.78,
+        "contribution": "proportion of 1,800 canonical stations"
+      },
+      {
+        "factor": "pm25_range",
+        "value": "5.0 to 11.7",
+        "contribution": "ug_m3 tier bounds"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0036",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "aqi_status:moderate",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "aqi_tier_station_count",
+    "result_value": 241,
+    "result_unit": "stations",
+    "result_category": "moderate",
+    "priority_rank": 2,
+    "finding": "EPA AQI tier 'moderate' accounts for 241 of 1,800 stations (13.39%), mean PM2.5 = 25.08 ug_m3.",
+    "evidence": [
+      {
+        "factor": "share_pct",
+        "value": 13.39,
+        "contribution": "proportion of 1,800 canonical stations"
+      },
+      {
+        "factor": "pm25_range",
+        "value": "12.2 to 35.4",
+        "contribution": "ug_m3 tier bounds"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0037",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "aqi_status:unhealthy_for_sensitive_groups",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "aqi_tier_station_count",
+    "result_value": 303,
+    "result_unit": "stations",
+    "result_category": "unhealthy_for_sensitive_groups",
+    "priority_rank": 3,
+    "finding": "EPA AQI tier 'unhealthy_for_sensitive_groups' accounts for 303 of 1,800 stations (16.83%), mean PM2.5 = 45.41 ug_m3.",
+    "evidence": [
+      {
+        "factor": "share_pct",
+        "value": 16.83,
+        "contribution": "proportion of 1,800 canonical stations"
+      },
+      {
+        "factor": "pm25_range",
+        "value": "35.5 to 55.3",
+        "contribution": "ug_m3 tier bounds"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0038",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "aqi_status:unhealthy",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "aqi_tier_station_count",
+    "result_value": 1015,
+    "result_unit": "stations",
+    "result_category": "unhealthy",
+    "priority_rank": 4,
+    "finding": "EPA AQI tier 'unhealthy' accounts for 1015 of 1,800 stations (56.39%), mean PM2.5 = 92.41 ug_m3.",
+    "evidence": [
+      {
+        "factor": "share_pct",
+        "value": 56.39,
+        "contribution": "proportion of 1,800 canonical stations"
+      },
+      {
+        "factor": "pm25_range",
+        "value": "55.5 to 150.2",
+        "contribution": "ug_m3 tier bounds"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0039",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "aqi_status:very_unhealthy",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "aqi_tier_station_count",
+    "result_value": 155,
+    "result_unit": "stations",
+    "result_category": "very_unhealthy",
+    "priority_rank": 5,
+    "finding": "EPA AQI tier 'very_unhealthy' accounts for 155 of 1,800 stations (8.61%), mean PM2.5 = 177.38 ug_m3.",
+    "evidence": [
+      {
+        "factor": "share_pct",
+        "value": 8.61,
+        "contribution": "proportion of 1,800 canonical stations"
+      },
+      {
+        "factor": "pm25_range",
+        "value": "150.6 to 236.8",
+        "contribution": "ug_m3 tier bounds"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0040",
+    "result_type": "ranking",
+    "record_id": null,
+    "entity_id": null,
+    "group_key": "aqi_status:hazardous",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "aqi_tier_station_count",
+    "result_value": 0,
+    "result_unit": "stations",
+    "result_category": "hazardous",
+    "priority_rank": 6,
+    "finding": "EPA AQI tier 'hazardous' (>250.4 ug_m3) has 0 stations (0.0%) in this snapshot (max observed 236.8 ug_m3).",
+    "evidence": [
+      {
+        "factor": "share_pct",
+        "value": 0.0,
+        "contribution": "proportion of 1,800 canonical stations"
+      },
+      {
+        "factor": "pm25_range",
+        "value": "None to None",
+        "contribution": "ug_m3 tier bounds"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "conditional",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0041",
+    "result_type": "ranking",
+    "record_id": "AQ-00801",
+    "entity_id": 1801,
+    "group_key": "station:india:new_delhi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "station_pm25",
+    "result_value": 236.8,
+    "result_unit": "ug_m3",
+    "result_category": "very_unhealthy",
+    "priority_rank": 1,
+    "finding": "Station 1801 in new_delhi, india records 236.8 ug_m3 (very_unhealthy), +51.15 ug_m3 vs city mean.",
+    "evidence": [
+      {
+        "factor": "city_mean_pm25",
+        "value": 185.65,
+        "contribution": "gap +51.15 ug_m3"
+      },
+      {
+        "factor": "global_mean_pm25",
+        "value": 78.7,
+        "contribution": "gap +158.10 ug_m3"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0042",
+    "result_type": "ranking",
+    "record_id": "AQ-01547",
+    "entity_id": 2547,
+    "group_key": "station:india:new_delhi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "station_pm25",
+    "result_value": 217.9,
+    "result_unit": "ug_m3",
+    "result_category": "very_unhealthy",
+    "priority_rank": 2,
+    "finding": "Station 2547 in new_delhi, india records 217.9 ug_m3 (very_unhealthy), +32.25 ug_m3 vs city mean.",
+    "evidence": [
+      {
+        "factor": "city_mean_pm25",
+        "value": 185.65,
+        "contribution": "gap +32.25 ug_m3"
+      },
+      {
+        "factor": "global_mean_pm25",
+        "value": 78.7,
+        "contribution": "gap +139.20 ug_m3"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0043",
+    "result_type": "ranking",
+    "record_id": "AQ-00176",
+    "entity_id": 1176,
+    "group_key": "station:india:new_delhi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "station_pm25",
+    "result_value": 216.1,
+    "result_unit": "ug_m3",
+    "result_category": "very_unhealthy",
+    "priority_rank": 3,
+    "finding": "Station 1176 in new_delhi, india records 216.1 ug_m3 (very_unhealthy), +30.45 ug_m3 vs city mean.",
+    "evidence": [
+      {
+        "factor": "city_mean_pm25",
+        "value": 185.65,
+        "contribution": "gap +30.45 ug_m3"
+      },
+      {
+        "factor": "global_mean_pm25",
+        "value": 78.7,
+        "contribution": "gap +137.40 ug_m3"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0044",
+    "result_type": "ranking",
+    "record_id": "AQ-01086",
+    "entity_id": 2086,
+    "group_key": "station:india:new_delhi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "station_pm25",
+    "result_value": 214.6,
+    "result_unit": "ug_m3",
+    "result_category": "very_unhealthy",
+    "priority_rank": 4,
+    "finding": "Station 2086 in new_delhi, india records 214.6 ug_m3 (very_unhealthy), +28.95 ug_m3 vs city mean.",
+    "evidence": [
+      {
+        "factor": "city_mean_pm25",
+        "value": 185.65,
+        "contribution": "gap +28.95 ug_m3"
+      },
+      {
+        "factor": "global_mean_pm25",
+        "value": 78.7,
+        "contribution": "gap +135.90 ug_m3"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  },
+  {
+    "result_id": "RES-0045",
+    "result_type": "ranking",
+    "record_id": "AQ-00276",
+    "entity_id": 1276,
+    "group_key": "station:india:new_delhi",
+    "period_start": "2026-12-13T00:00:00Z",
+    "period_end": "2026-12-13T00:00:00Z",
+    "metric_name": "station_pm25",
+    "result_value": 214.3,
+    "result_unit": "ug_m3",
+    "result_category": "very_unhealthy",
+    "priority_rank": 5,
+    "finding": "Station 1276 in new_delhi, india records 214.3 ug_m3 (very_unhealthy), +28.65 ug_m3 vs city mean.",
+    "evidence": [
+      {
+        "factor": "city_mean_pm25",
+        "value": 185.65,
+        "contribution": "gap +28.65 ug_m3"
+      },
+      {
+        "factor": "global_mean_pm25",
+        "value": 78.7,
+        "contribution": "gap +135.60 ug_m3"
+      }
+    ],
+    "method_version": "1.0.0",
+    "data_version": "1.0.0",
+    "generated_at": "2026-12-16T15:43:36Z",
+    "quality_status": "validated",
+    "limitation": "Cross-sectional synthetic snapshot (2026-12-13T00:00:00Z, data_version=1.0.0); comparative benchmark only, not a real-world public-health advisory."
+  }
+]

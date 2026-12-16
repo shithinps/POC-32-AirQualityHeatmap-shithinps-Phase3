@@ -1,0 +1,25 @@
+{
+  "approved_track": "Track A \u2014 Comparative Intelligence",
+  "data_version": "1.0.0",
+  "method_version": "1.0.0",
+  "validation_result": "PASS",
+  "independent_recalculation_mismatches": [],
+  "min_group_size_threshold": 5,
+  "observed_min_country_group_size": 79,
+  "observed_min_city_group_size": 79,
+  "min_group_size_check": "PASS",
+  "ranking_stability": {
+    "spearman_mean_vs_median_rank": 1.0,
+    "spearman_mean_vs_trimmed_mean_rank": 0.9956,
+    "max_country_rank_shift_mean_vs_median": 0
+  },
+  "baseline_comparison": {
+    "baseline_global_mean_pm25": 78.7,
+    "equal_weighted_14_country_mean_pm25": 69.49,
+    "weighted_vs_equal_country_mean_delta": 9.21,
+    "india_sample_share_pct": 24.72,
+    "india_pm25_mass_share_pct": 32.93
+  },
+  "contract_schema_errors": [],
+  "validated_result_count": 45
+}
