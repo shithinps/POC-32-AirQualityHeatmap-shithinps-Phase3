@@ -90,3 +90,7 @@ def get_summary_stats():
 # Phase 3 Post #4: Read-only Data Intelligence API
 from backend.intelligence.routes import router as intelligence_router
 app.include_router(intelligence_router)
+
+# Phase 3 Post #5: Read-only Deterministic Grounded Data Assistant API
+from backend.assistant.routes import router as assistant_router
+app.include_router(assistant_router)

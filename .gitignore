@@ -21,3 +21,7 @@ repomix-output.txt
 !data/published/intelligence_data.json
 !data/quality/
 !data/quality/*
+
+# Phase 3 Post #5 runtime logs
+assistant/logs/*.jsonl
+p05_feeders_bundle.txt

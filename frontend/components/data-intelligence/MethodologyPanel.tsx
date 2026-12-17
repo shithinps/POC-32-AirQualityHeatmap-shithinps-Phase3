@@ -17,7 +17,7 @@ export default function MethodologyPanel({ summaryData, breakdowns }: Methodolog
   const rows = [
     { label: "Approved Track", value: metadata.approved_track },
     { label: "Method Name", value: "Deterministic multi-level comparative aggregation (mean, median, 10%-trimmed mean, dispersion, baseline gap)" },
-    { label: "Canonical Source", value: "/data/canonical/intelligence_data.csv (served via validated Post #3 JSON)" },
+    { label: "Canonical Source", value: "Approved canonical snapshot (served strictly via validated Post #3 JSON outputs)" },
     { label: "Baseline Method", value: breakdowns.baseline.baseline_method },
     {
       label: "Baseline Comparison",

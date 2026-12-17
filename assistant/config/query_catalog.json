@@ -1,0 +1,193 @@
+{
+  "catalog_version": "1.0.0",
+  "approved_track": "Track A \u2014 Comparative Intelligence",
+  "intents": {
+    "get_summary": {
+      "description": "Return approved Track A executive summary, key findings, and baseline snapshot metrics.",
+      "source": "intelligence_summary.json + validation_metrics.json",
+      "allowed_parameters": {},
+      "query_function": "get_summary",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "get_ranking": {
+      "description": "Return highest, lowest, or extreme ranked countries, cities, or stations.",
+      "source": "track_a_detailed_analysis.json + intelligence_results.json",
+      "allowed_parameters": {
+        "group_level": {
+          "type": "string",
+          "allowed_values": [
+            "country",
+            "city",
+            "station"
+          ],
+          "default": "country"
+        },
+        "direction": {
+          "type": "string",
+          "allowed_values": [
+            "highest",
+            "lowest",
+            "extremes"
+          ],
+          "default": "highest"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 25,
+          "default": 5
+        }
+      },
+      "query_function": "get_ranking",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "compare_groups": {
+      "description": "Compare two approved countries or two approved cities on mean, median, dispersion, and baseline gap.",
+      "source": "track_a_detailed_analysis.json + intelligence_results.json",
+      "allowed_parameters": {
+        "group_level": {
+          "type": "string",
+          "allowed_values": [
+            "country",
+            "city"
+          ]
+        },
+        "group_a": {
+          "type": "string",
+          "required": true
+        },
+        "group_b": {
+          "type": "string",
+          "required": true
+        }
+      },
+      "query_function": "compare_groups",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "get_aqi_distribution": {
+      "description": "Return EPA AQI category counts and shares including explicit absent hazardous tier.",
+      "source": "track_a_detailed_analysis.json + intelligence_results.json",
+      "allowed_parameters": {
+        "status_filter": {
+          "type": "string",
+          "allowed_values": [
+            "good",
+            "moderate",
+            "unhealthy_for_sensitive_groups",
+            "unhealthy",
+            "very_unhealthy",
+            "hazardous"
+          ],
+          "required": false
+        }
+      },
+      "query_function": "get_aqi_distribution",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "explain_sample_weight": {
+      "description": "Explain India PM2.5 mass share versus per-station mean rank and weighted vs equal-weighted delta.",
+      "source": "validation_metrics.json + track_a_detailed_analysis.json + weak_case_review.json",
+      "allowed_parameters": {},
+      "query_function": "explain_sample_weight",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "explain_result": {
+      "description": "Explain one approved intelligence result (RES-XXXX) or canonical station record (AQ-XXXXX).",
+      "source": "intelligence_results.json + data/canonical/intelligence_data.csv (bounded lookup)",
+      "allowed_parameters": {
+        "result_id": {
+          "type": "string",
+          "pattern": "^RES-\\d{4}$",
+          "required": false
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^AQ-\\d{5}$",
+          "required": false
+        }
+      },
+      "query_function": "explain_result",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "explain_method": {
+      "description": "Explain the deterministic comparative aggregation method, baseline delta, and ranking stability.",
+      "source": "validation_metrics.json + track_a_detailed_analysis.json",
+      "allowed_parameters": {},
+      "query_function": "explain_method",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "explain_limitation": {
+      "description": "Return approved limitations, unsupported uses, and 5 documented weak cases (WC-01 to WC-05).",
+      "source": "intelligence_summary.json + weak_case_review.json",
+      "allowed_parameters": {},
+      "query_function": "explain_limitation",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    },
+    "get_data_freshness": {
+      "description": "Return data_version, method_version, generated_at, manifest identity, and staleness rule status.",
+      "source": "data/manifest.json + intelligence_summary.json + validation_metrics.json",
+      "allowed_parameters": {},
+      "query_function": "get_data_freshness",
+      "requires_evidence": true,
+      "supported_track": "Track A \u2014 Comparative Intelligence"
+    }
+  },
+  "suggested_questions": [
+    {
+      "id": "sq-1",
+      "label": "Highest country PM2.5 mean",
+      "question": "Which country has the highest synthetic average PM2.5 concentration?",
+      "intent": "get_ranking"
+    },
+    {
+      "id": "sq-2",
+      "label": "Highest & lowest cities",
+      "question": "Which represented cities have the highest and lowest comparative averages?",
+      "intent": "get_ranking"
+    },
+    {
+      "id": "sq-3",
+      "label": "AQI category distribution",
+      "question": "How are the five populated AQI categories distributed?",
+      "intent": "get_aqi_distribution"
+    },
+    {
+      "id": "sq-4",
+      "label": "India mass-share paradox",
+      "question": "Why does India contribute a larger share of total PM2.5 mass despite not having the highest country mean?",
+      "intent": "explain_sample_weight"
+    },
+    {
+      "id": "sq-5",
+      "label": "Evidence for RES-0001",
+      "question": "What evidence supports RES-0001?",
+      "intent": "explain_result"
+    },
+    {
+      "id": "sq-6",
+      "label": "Dataset limitations",
+      "question": "What are the limitations of this synthetic dataset?",
+      "intent": "explain_limitation"
+    },
+    {
+      "id": "sq-7",
+      "label": "Compare Egypt vs Australia",
+      "question": "Compare Egypt and Australia",
+      "intent": "compare_groups"
+    },
+    {
+      "id": "sq-8",
+      "label": "Data versions & freshness",
+      "question": "What are the current data and method versions and freshness status?",
+      "intent": "get_data_freshness"
+    }
+  ]
+}

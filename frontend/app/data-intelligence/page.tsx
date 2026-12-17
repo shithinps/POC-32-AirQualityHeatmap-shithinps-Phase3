@@ -13,6 +13,7 @@ import PriorityOrExceptionTable from "../../components/data-intelligence/Priorit
 import EvidencePanel from "../../components/data-intelligence/EvidencePanel";
 import MethodologyPanel from "../../components/data-intelligence/MethodologyPanel";
 import LimitationsPanel from "../../components/data-intelligence/LimitationsPanel";
+import AssistantPanel from "../../components/data-assistant/AssistantPanel";
 import {
   fetchIntelligenceBreakdowns,
   fetchIntelligenceResultDetail,
@@ -207,6 +208,8 @@ export default function DataIntelligencePage() {
               <IntelligenceHeader metadata={summaryData.metadata} summary={summaryData.summary} />
 
               <IntelligenceSummaryCards summaryData={summaryData} breakdowns={breakdowns} />
+
+              <AssistantPanel metadata={summaryData.metadata} onInspectResult={handleSelectResult} />
 
               <PrimaryIntelligenceView breakdowns={breakdowns} />
 

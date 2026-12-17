@@ -1,0 +1,72 @@
+{
+  "approved_track": "Track A \u2014 Comparative Intelligence",
+  "mode": "A \u2014 Deterministic Guided Assistant",
+  "enabled_intents": [
+    {
+      "intent": "get_summary",
+      "purpose": "Return approved Track A executive summary, key findings, and baseline metrics."
+    },
+    {
+      "intent": "get_ranking",
+      "purpose": "Return highest, lowest, or extreme ranked countries, cities, or stations."
+    },
+    {
+      "intent": "compare_groups",
+      "purpose": "Compare two approved countries or two approved cities on PM2.5 and baseline gap."
+    },
+    {
+      "intent": "get_aqi_distribution",
+      "purpose": "Return EPA AQI tier counts/shares across 5 populated tiers plus explicit absent hazardous tier."
+    },
+    {
+      "intent": "explain_sample_weight",
+      "purpose": "Explain why India leads total PM2.5 mass share despite ranking #3 by per-station mean."
+    },
+    {
+      "intent": "explain_result",
+      "purpose": "Explain one approved RES-XXXX result or AQ-XXXXX canonical station record with evidence."
+    },
+    {
+      "intent": "explain_method",
+      "purpose": "Return deterministic comparative aggregation method, baseline delta, and ranking stability."
+    },
+    {
+      "intent": "explain_limitation",
+      "purpose": "Return approved synthetic-data limitations, unsupported uses, and 5 weak cases."
+    },
+    {
+      "intent": "get_data_freshness",
+      "purpose": "Return data_version, method_version, generated_at, snapshot date, and staleness status."
+    }
+  ],
+  "disabled_intents": [
+    {
+      "intent": "get_period_change",
+      "reason": "Single cross-sectional snapshot (2026-12-13T00:00:00Z); no longitudinal time series."
+    },
+    {
+      "intent": "list_anomalies",
+      "reason": "Track D Anomaly Detection not approved for POC-32."
+    },
+    {
+      "intent": "describe_segment",
+      "reason": "Track E Segmentation not approved for POC-32."
+    },
+    {
+      "intent": "get_prediction",
+      "reason": "Track F Predictive Modeling not approved; forecasting prohibited."
+    },
+    {
+      "intent": "compare_scenarios",
+      "reason": "Track G Simulation not approved for POC-32."
+    },
+    {
+      "intent": "list_themes",
+      "reason": "Track H Text & Theme not approved for POC-32."
+    },
+    {
+      "intent": "list_priority_items",
+      "reason": "Track C/D Risk Priority not approved; use get_ranking for Track A benchmarks."
+    }
+  ]
+}
