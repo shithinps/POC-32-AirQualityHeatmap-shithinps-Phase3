@@ -86,3 +86,7 @@ def get_summary_stats():
         "total_population_exposed": total_pop,
         "category_distribution": categories
     }
+
+# Phase 3 Post #4: Read-only Data Intelligence API
+from backend.intelligence.routes import router as intelligence_router
+app.include_router(intelligence_router)

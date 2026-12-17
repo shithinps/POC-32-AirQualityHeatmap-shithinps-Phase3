@@ -1,0 +1,16 @@
+# Data Intelligence Page Plan
+- **Repository:** `POC-32-AirQualityHeatmap-shithinps-Phase3` (FastAPI + Next.js 15.1.0 / React 19 / Tailwind CSS 3.4.1 / TypeScript 5)
+- **Baseline Post #3 Commit:** `36bed04c7d1758da304106fe5e1759969e8b1c`
+- **Existing Operational Route:** `/` (`frontend/app/page.tsx`) — preserved unchanged (MapLibre GL heatmap, country filter, CSV export, station dossier, Info modal, `/api/health`, `/api/stations`, `/api/geojson`, `/api/stats`)
+- **New Intelligence Route:** `/data-intelligence` (`frontend/app/data-intelligence/page.tsx`) with `Topbar` nav links (`Operational View | Data Intelligence`) and independent scroll container
+- **Approved Track:** Track A — Comparative Intelligence
+- **Primary Analytical Question:** How do observed synthetic PM2.5 concentrations and EPA AQI category distributions compare across the 14 countries, 20 cities, and 1800 monitoring stations in the canonical snapshot?
+- **Decision to Be Supported:** Provide structured cross-country, cross-city, and station-level comparative benchmarking of synthetic PM2.5 distributions and AQI severity tiers for analytical review (explicitly framed as synthetic snapshot comparisons rather than real-world public-health advisories or physical mitigation allocation).
+- **Integration Pattern:** **Pattern A — Backend API** (`backend/intelligence/` mounted on `main.py`, runtime validator in `frontend/services/intelligenceValidator.ts`)
+- **Versions & Validation:** `data_version=1.0.0`, `method_version=1.0.0`, `generated_at=2026-12-17T02:23:38Z`, `PASS` (45 results, 0 schema/narrative/recalculation errors)
+- **Sections & Components:** `IntelligenceHeader`, `DataFreshnessBadge`, `IntelligenceSummaryCards` (6 cards), `PrimaryIntelligenceView` (14 countries, 20 cities, 6 AQI tiers incl. absent `hazardous`, extreme stations), `KeyFindingsPanel`, `IntelligenceFilters`, `PriorityOrExceptionTable`, `EvidencePanel`, `MethodologyPanel`, `LimitationsPanel`
+- **Filters:** Search, `metric_name`, `result_category`, `quality_status`, `sort_by`/`sort_order`, pagination, city country-context filter
+- **States:** Skeleton loading, safe error alert + retry (no fabricated fallbacks), empty filter state + clear-filters CTA, stale banner on version/timestamp mismatch or age > 30 days
+- **Responsive, Accessibility & Performance:** Mobile (`390x844`) to desktop (`1440x900`), horizontal table scroll, ARIA roles (`tablist`, `tab`, `tabpanel`, `dialog`, `alert`), labeled inputs, Escape-to-close drawer, canonical CSV never loaded into browser
+- **Tests:** `tests/intelligence-contract/test_contract.py`, `tests/intelligence-api/test_api.py`, `tests/regression/test_operational_regression.py`, `tests/intelligence-ui/test_ui_contract.py`, `tests/selenium/test_e2e_intelligence.py`
+- **Known Limitations:** 1800 synthetic records (`is_synthetic=True`), single snapshot (`2026-12-13T00:00:00Z`), unequal samples (`india` n=445, 24.72% of stations, 32.93% of PM2.5 mass), PM2.5 only, absent tier `hazardous`, LLM assistant deferred to Post #5
