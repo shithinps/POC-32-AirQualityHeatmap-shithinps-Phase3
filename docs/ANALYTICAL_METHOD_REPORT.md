@@ -1,42 +1,6 @@
 # Analytical Method Report
-
-## Project
-- **PoC 32 — Air Quality Heatmap** (Phase 3 Post #3)
-
-## Canonical Data Version
-- `1.0.0` (`/data/canonical/intelligence_data.csv`)
-
-## Method Version
-- `1.0.0` (`data-science/scripts/track-specific/comparative_intelligence.py`)
-
-## Target User
-- Environmental Data Analysts benchmarking synthetic cross-regional PM2.5 distributions.
-
-## Analytical Question
-- How do observed synthetic PM2.5 concentrations and EPA AQI category distributions compare across the 14 countries, 20 cities, and 1,800 monitoring stations in the canonical snapshot?
-
-## Decision to Be Supported
-- Structured cross-country, cross-city, and station-level comparative benchmarking of synthetic PM2.5 distributions and AQI severity tiers for analytical review.
-
-## Approved Track
-- **Track A — Comparative Intelligence**
-
-## Input Contract & Excluded Fields
-- 13 required fields (`0` nulls, unit `ug_m3`); excluded `related_entity_id`, `text_value`, `record_type`, `source_name`, `source_record_id`, `stage`, `title`.
-
-## Missing-Value Handling
-- Fail-fast schema and null check (`0` missing values).
-
-## Baseline
-- Record-weighted global mean = `78.7 ug_m3`, global median = `72.75 ug_m3`, equal-weighted 14-country mean = `69.49 ug_m3`. Top simple country mean: `egypt` (`154.55 ug_m3`); lowest: `australia` (`26.65 ug_m3`).
-
-## Selected Method & Parameters
-- Deterministic multi-level comparative aggregation (`MIN_GROUP_SIZE = 5`, `TRIM_PCT = 0.10`, tie-breaking `mean_pm25 DESC, median_pm25 DESC, group_key ASC`).
-
-## Data Leakage Assessment
-- `status` is deterministically derived from `pm25` thresholds and is reported strictly as a descriptive breakdown, never as a predictor of `pm25`. Identifiers are excluded from features. Single snapshot (`2026-12-13T00:00:00Z`) prevents temporal leakage.
-
-## Method Execution & Intelligence Results
+- **PoC 32 — Air Quality Heatmap** | `data_version = 1.0.0` | `method_version = 1.0.0` | **Track A — Comparative Intelligence**
+- **Baseline:** Record-weighted global mean `78.7 ug_m3`, median `72.75 ug_m3`, equal-weighted 14-country mean `69.49 ug_m3` (delta `+9.21 ug_m3`). Top country by mean: `egypt` (`154.55 ug_m3`); lowest: `australia` (`26.65 ug_m3`).
 
 ### Country-Level Comparative Rankings (14 Countries, `ug_m3`)
 | Mean Rank | Median Rank | Country | Stations (`n`) | Mean PM2.5 | Median PM2.5 | 10% Trimmed Mean | Std Dev | Gap vs Global Mean | `very_unhealthy` Share |
@@ -89,9 +53,3 @@
 | unhealthy | 1015 | 56.39% | 92.41 | 55.5 | 150.2 |
 | very_unhealthy | 155 | 8.61% | 177.38 | 150.6 | 236.8 |
 | hazardous | 0 | 0.0% | N/A | N/A | N/A |
-
-## Explainability, Assumptions, Limitations & Unsupported Uses
-- **Explainability:** Exact arithmetic aggregations with sample counts (`n`), unit (`ug_m3`), and baseline gaps.
-- **Assumptions:** Equal per-station weight within group means; `min_group_size = 5`.
-- **Limitations:** Synthetic snapshot (`is_synthetic = True`, `2026-12-13T00:00:00Z`), single pollutant (`pm25`), unequal country sample sizes (`india` n=445 vs n=79–100), absent `hazardous` tier.
-- **Unsupported Uses:** Real-world air-quality telemetry, public-health advisories, regulatory enforcement, trend forecasting, or physical mitigation allocation.
