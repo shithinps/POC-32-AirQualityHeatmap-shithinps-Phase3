@@ -1,6 +1,6 @@
 # Phase 3 Final Evidence Index (`POC-32`)
 
-Generated: `2026-12-18T03:07:47Z` | Data Version: `1.0.0` | Method Version: `1.0.0`
+Generated: `2026-12-18T03:10:28Z` | Data Version: `1.0.0` | Method Version: `1.0.0` | Tag: `phase3-v1.0.0`
 
 | File Path | Size |
 |---|---|
@@ -31,8 +31,7 @@ Generated: `2026-12-18T03:07:47Z` | Data Version: `1.0.0` | Method Version: `1.0
 | `final-evidence/11-selenium-e2e/screenshots/evidence_panel_desktop.png` | 130,745 bytes |
 | `final-evidence/11-selenium-e2e/screenshots/operational_desktop.png` | 151,129 bytes |
 | `final-evidence/11-selenium-e2e/selenium_live_output.txt` | 929 bytes |
+| `final-evidence/12-clean-clone/clean_clone_verification.txt` | 786 bytes |
 | `final-evidence/13-deployment/docker_build_and_smoke.txt` | 4,526 bytes |
 | `final-evidence/13-deployment/env_config_inventory.txt` | 806 bytes |
 | `final-evidence/13-deployment/live_render_probe.txt` | 3,738 bytes |
-
-*(Additional folder `final-evidence/12-clean-clone/` is populated during the clean-clone verification step on the final pushed release commit.)*
