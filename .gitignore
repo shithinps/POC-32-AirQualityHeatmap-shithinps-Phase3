@@ -25,3 +25,13 @@ repomix-output.txt
 # Phase 3 Post #5 runtime logs
 assistant/logs/*.jsonl
 p05_feeders_bundle.txt
+
+# Phase 3 Post #6 hygiene & secret protection
+.env
+.env.local
+.env.*.local
+**/__pycache__/
+*.pyc
+*.pyo
+repomix-claude.xml
+p06_*
