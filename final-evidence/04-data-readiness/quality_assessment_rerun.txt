@@ -1,0 +1,10 @@
+SAMPLE_COLS=['id', 'name', 'city', 'country', 'country_code', 'lat', 'lng', 'pm25', 'pm10', 'intensity', 'aqi_category', 'status_color', 'population_exposed']
+SAMPLE_ROWS=1800 CANON_ROWS=1800
+SAMPLE_FIRST_ROW={'id': '1001', 'name': 'Mexico City Air Monitor #01', 'city': 'Mexico City', 'country': 'Mexico', 'country_code': 'MX', 'lat': '19.77088', 'lng': '-98.97336', 'pm25': '84.9', 'pm10': '120.3', 'intensity': '84.9', 'aqi_category': 'Unhealthy', 'status_color': '#ef4444', 'population_exposed': '315936'}
+CANON_FIRST_SOURCE_RECORD_ID=1001
+MATCHED_ID_COL=id
+PATCHED assess_data_quality.py: df_sample["station_id"] -> df_sample["id"]
+RUN RC=0
+STDOUT=Quality assessment generated successfully.
+STDERR=
+QA_STATUS=PASS BLOCKING=0 PARITY=True

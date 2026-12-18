@@ -7,6 +7,7 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import NoSuchElementException, StaleElementReferenceException
 from selenium.webdriver.support.ui import Select, WebDriverWait
 
 BASE_URL = os.environ.get("APP_BASE_URL", "http://localhost:3000").rstrip("/")
@@ -70,7 +71,14 @@ class TestIntelligenceE2E(unittest.TestCase):
         search.send_keys("egypt")
         inspect_btn = w.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="inspect-RES-0001"]')))
         inspect_btn.click()
-        panel = w.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="evidence-panel"]')))
+        def _wait_evidence_loaded(drv):
+            try:
+                el = drv.find_element(By.CSS_SELECTOR, '[data-testid="evidence-panel"]')
+                return el if "154.55" in el.text else False
+            except (NoSuchElementException, StaleElementReferenceException):
+                return False
+
+        panel = w.until(_wait_evidence_loaded)
         self.assertIn("154.55", panel.text)
         self.assertIn("limitation", panel.text.lower())
         time.sleep(0.3)

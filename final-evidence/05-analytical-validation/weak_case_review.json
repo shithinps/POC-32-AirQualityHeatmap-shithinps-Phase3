@@ -1,0 +1,54 @@
+{
+  "approved_track": "Track A \u2014 Comparative Intelligence",
+  "data_version": "1.0.0",
+  "method_version": "1.0.0",
+  "weak_cases_reviewed_count": 5,
+  "mean_vs_median_rank_shifters": [],
+  "weak_cases": [
+    {
+      "case_id": "WC-01",
+      "record_or_group": "country:india (n=445) vs smallest country (n=79)",
+      "output": "india accounts for 24.72% of stations and 32.93% of total PM2.5 mass (mean 104.84 ug_m3, rank #3); highest-ranked country by mean is egypt (154.55 ug_m3, rank #1).",
+      "concern": "Unequal sample sizes pull the record-weighted global mean (78.7 ug_m3) by +9.21 ug_m3 relative to the equal-weighted 14-country mean (69.49 ug_m3).",
+      "likely_cause": "Unequal city/station counts across countries in the canonical snapshot.",
+      "impact": "Ranking by raw PM2.5 sum conflates station count with pollution intensity.",
+      "action_or_limitation": "Primary rankings use per-station mean and median PM2.5; both weighted and equal-weighted baselines are reported."
+    },
+    {
+      "case_id": "WC-02",
+      "record_or_group": "aqi_status:hazardous (0 records)",
+      "output": "0 of 1800 stations fall in the 'hazardous' EPA AQI tier (>250.4 ug_m3); max observed value is 236.8 ug_m3.",
+      "concern": "Missing severity group in canonical snapshot.",
+      "likely_cause": "Calibrated synthetic regional profiles cap station generation below 250.4 ug_m3.",
+      "impact": "No comparative benchmark exists for the extreme hazardous tier.",
+      "action_or_limitation": "Documented explicitly as an absent group with quality_status='conditional'."
+    },
+    {
+      "case_id": "WC-03",
+      "record_or_group": "High-tail IQR boundary stations (pm25 > 198.6 ug_m3, n=24)",
+      "output": "24 stations exceed the global upper IQR fence (198.6 ug_m3), led by 1801 (236.8 ug_m3 in new_delhi).",
+      "concern": "Right-tail extremes can shift arithmetic group means relative to group medians.",
+      "likely_cause": "High-pollution synthetic station profiles in urban centers.",
+      "impact": "Maximum country rank shift between mean and median is 0 positions (Spearman rho = 1.0).",
+      "action_or_limitation": "Report median and 10%-trimmed mean alongside arithmetic mean for every country."
+    },
+    {
+      "case_id": "WC-04",
+      "record_or_group": "Boundary threshold stations near EPA AQI cutoffs",
+      "output": "Lowest station 1005 (5.0 ug_m3, good).",
+      "concern": "Small variations near EPA AQI breakpoints flip categorical status labels.",
+      "likely_cause": "Deterministic step-function mapping from continuous pm25 to discrete status.",
+      "impact": "Status tier counts are sensitive near thresholds; status is post-measurement derived.",
+      "action_or_limitation": "Exclude status as a predictor of pm25 (leakage control) and evaluate continuous pm25 directly."
+    },
+    {
+      "case_id": "WC-05",
+      "record_or_group": "All 1800 records (synthetic snapshot limitation)",
+      "output": "100% synthetic cross-sectional records (observed_at=2026-12-13T00:00:00Z, is_synthetic=True).",
+      "concern": "Risk of misinterpreting comparative rankings as live regulatory readings or public-health advisories.",
+      "likely_cause": "Dataset constructed for Phase 3 comparative benchmarking.",
+      "impact": "Cannot support temporal trends, forecasting, or real-world clinical/policy interventions.",
+      "action_or_limitation": "Enforced explicit limitation banner on every result record and summary report."
+    }
+  ]
+}

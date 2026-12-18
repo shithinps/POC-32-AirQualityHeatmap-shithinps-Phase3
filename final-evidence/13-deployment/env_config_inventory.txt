@@ -1,0 +1,20 @@
+# POC-32 Environment Variable Inventory (NAMES ONLY — NO SECRETS)
+Captured: 2026-12-18T03:07:47Z
+
+Backend (Render: poc32-backend, Root Directory: repo root)
+- PORT (injected automatically by Render; default 8000 in Dockerfile)
+- No LLM API keys required (Mode A deterministic assistant, llm_enabled=false)
+- OCM_API_KEY is NOT used by main.py, data pipeline, or assistant (only legacy EV scripts).
+
+Frontend (Render: poc32-frontend, Root Directory: frontend/)
+- NEXT_PUBLIC_API_URL=https://poc32-backend.onrender.com (no trailing slash)
+
+Testing (optional)
+- APP_BASE_URL=https://poc32-frontend.onrender.com (Selenium E2E override; defaults to http://localhost:3000)
+
+Templates committed to Git:
+- .env.example
+- frontend/.env.example
+
+Excluded from Git & Docker images:
+- .env, .env.local, .env.*.local

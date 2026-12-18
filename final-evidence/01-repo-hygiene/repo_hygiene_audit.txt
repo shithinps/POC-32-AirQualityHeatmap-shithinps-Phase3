@@ -1,0 +1,10 @@
+# Repository Hygiene Audit — 2026-12-18T03:07:47Z
+HEAD (pre-docs commit): a8efc1acdc24dd0b582f84dc20f4eb3f8d8c2617
+Tracked .env files: (none — CLEAN)
+Tracked .env.example templates: ['.env.example', 'frontend/.env.example']
+Tracked __pycache__/*.pyc files: (none — CLEAN)
+Secret pattern hits in code/docs: (none — CLEAN)
+Hardcoded Windows/macOS user paths in code/docs: (none — CLEAN)
+Historical note: .env was originally committed in 7dc774a (baseline setup) and untracked in a8efc1a.
+Docker image isolation check: .env in container => CLEAN (see 13-deployment/docker_build_and_smoke.txt).
+Rotation action item: rotate OCM_API_KEY on OpenChargeMap if that legacy key remains active.

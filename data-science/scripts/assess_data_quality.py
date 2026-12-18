@@ -53,7 +53,7 @@ def main():
 
     source_parity = (
         len(df) == len(df_sample)
-        and (df["source_record_id"].astype(str).tolist() == df_sample["station_id"].astype(str).tolist())
+        and (df["source_record_id"].astype(str).tolist() == df_sample["id"].astype(str).tolist())
         and (pd.to_numeric(df["metric_value"]).round(4).tolist() == pd.to_numeric(df_sample["pm25"]).round(4).tolist())
     )
     if not source_parity:
@@ -104,7 +104,7 @@ def main():
         f"## Blocking Issues\n- None (`0` blocking issues found).\n\n"
         f"## Corrections Applied Through Pipeline\n- Added record-level value comparison between `published/intelligence_data.json` and `canonical/intelligence_data.csv` in `scripts/data_pipeline/validate_data.py` (Post #1 non-blocking enhancement).\n\n"
         f"## Updated Data Version\n- `{prof['data_versions'][0]}` (unchanged; canonical CSV values required no modification).\n\n"
-        f"## Final Quality Result\nPASS\n"
+        f"## Final Quality Result\n{status}\n"
     )
     OUT_MD.write_text(md, encoding="utf-8")
     print("Quality assessment generated successfully.")

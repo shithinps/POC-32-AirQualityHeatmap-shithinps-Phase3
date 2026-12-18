@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "blocking_issues_found": false,
+  "blocking_issue_count": 0,
+  "issues": [],
+  "metric_units": {
+    "pm25": [
+      "ug_m3"
+    ]
+  },
+  "mixed_units": {},
+  "source_sample_parity": true,
+  "published_json_value_parity": true,
+  "data_version": "1.0.0",
+  "dimensions": {
+    "Completeness": "PASS \u2014 100% populated across 19/20 columns (1800 rows); only optional related_entity_id is null by design.",
+    "Uniqueness": "PASS \u2014 1800 unique record_id, entity_id, and source_record_id values (0 duplicates).",
+    "Validity": "PASS \u2014 All types, ISO-8601 dates, WGS84 coordinates, and EPA AQI status enums comply with schema.json (pm25 range 5.0\u2013236.8 ug/m3).",
+    "Consistency": "PASS \u2014 Single unit (ug/m3), uniform UTC timestamp format, standardized categories/statuses, and 1:1 published JSON value parity.",
+    "Accuracy": "PASS \u2014 Exact 1:1 row and value parity verified against /data/source-sample/source_sample.csv.",
+    "Representativeness": "PASS \u2014 Full-population retention (100% of 1800 source records preserved across 14 countries).",
+    "Timeliness": "DOCUMENTED \u2014 Single cross-sectional synthetic snapshot (2026-12-13T00:00:00+00:00); non-longitudinal.",
+    "Provenance": "PASS \u2014 100% linked to fetch_air_quality_generator, source_record_id, is_synthetic=True, data_version=1.0.0.",
+    "Safety": "PASS \u2014 Zero PII, credentials, or restricted fields present.",
+    "Reproducibility": "PASS \u2014 Fully reproducible via /scripts/data_pipeline/ without manual spreadsheet edits."
+  }
+}

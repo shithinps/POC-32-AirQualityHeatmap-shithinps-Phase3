@@ -1,0 +1,411 @@
+{
+  "project_id": "POC-32",
+  "project_title": "Air Quality Heatmap",
+  "source_path": "data/canonical/intelligence_data.csv",
+  "record_count": 1800,
+  "column_count": 20,
+  "file_size_bytes": 526346,
+  "file_size_mb": 0.502,
+  "data_versions": [
+    "1.0.0"
+  ],
+  "record_type_distribution": {
+    "measurement": 1800
+  },
+  "unique_entities": 1800,
+  "unique_related_entities": 0,
+  "source_distribution": {
+    "fetch_air_quality_generator": 1800
+  },
+  "synthetic_distribution": {
+    "True": 1800
+  },
+  "numerical_coverage": {
+    "metric_name_distribution": {
+      "pm25": 1800
+    },
+    "metric_units_by_name": {
+      "pm25": [
+        "ug_m3"
+      ]
+    },
+    "non_null_count": 1800,
+    "invalid_or_infinite_count": 0,
+    "min": 5.0,
+    "max": 236.8,
+    "mean": 78.7,
+    "median": 72.75,
+    "std": 46.43
+  },
+  "temporal_coverage": {
+    "non_null_date_count": 1800,
+    "parseable_date_count": 1800,
+    "parse_success_rate_pct": 100.0,
+    "earliest": "2026-12-13T00:00:00+00:00",
+    "latest": "2026-12-13T00:00:00+00:00",
+    "unique_dates": 1,
+    "unique_months": 1,
+    "timezone_consistent_utc": true,
+    "is_snapshot_timestamp": true
+  },
+  "categorical_and_status_coverage": {
+    "category_count": 14,
+    "category_distribution": {
+      "india": 445,
+      "china": 183,
+      "united_states": 176,
+      "france": 100,
+      "united_arab_emirates": 99,
+      "germany": 98,
+      "mexico": 95,
+      "japan": 94,
+      "united_kingdom": 89,
+      "south_korea": 89,
+      "egypt": 87,
+      "brazil": 86,
+      "singapore": 80,
+      "australia": 79
+    },
+    "subcategory_count": 20,
+    "top_subcategories": {
+      "shanghai": 103,
+      "paris": 100,
+      "dubai": 99,
+      "berlin": 98,
+      "los_angeles": 97,
+      "mexico_city": 95,
+      "tokyo": 94,
+      "bengaluru": 93,
+      "mumbai": 92,
+      "kochi": 90,
+      "london": 89,
+      "seoul": 89,
+      "cairo": 87,
+      "chennai": 86,
+      "s\u00e3o_paulo": 86
+    },
+    "status_distribution": {
+      "unhealthy": 1015,
+      "unhealthy_for_sensitive_groups": 303,
+      "moderate": 241,
+      "very_unhealthy": 155,
+      "good": 86
+    },
+    "stage_distribution": {
+      "active_monitoring": 1800
+    }
+  },
+  "geographic_coverage": {
+    "valid_coordinate_count": 1800,
+    "invalid_coordinate_count": 0,
+    "latitude_min": -34.9019,
+    "latitude_max": 53.1906,
+    "longitude_min": -119.4599,
+    "longitude_max": 152.1448,
+    "unique_coordinate_pairs": 1800,
+    "duplicate_coordinate_pairs": 0
+  },
+  "text_coverage": {
+    "non_null_text_count": 1800,
+    "empty_or_whitespace_count": 0,
+    "avg_length": 88.91,
+    "max_length": 115,
+    "possible_truncated_count": 0
+  },
+  "columns": {
+    "record_id": {
+      "dtype": "str",
+      "expected_role": "Primary unique record identifier",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1800,
+      "examples": [
+        "AQ-00001",
+        "AQ-00002",
+        "AQ-00003",
+        "AQ-00004",
+        "AQ-00005"
+      ]
+    },
+    "record_type": {
+      "dtype": "str",
+      "expected_role": "Entity/record classification",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "measurement",
+        "measurement",
+        "measurement",
+        "measurement",
+        "measurement"
+      ]
+    },
+    "observed_at": {
+      "dtype": "str",
+      "expected_role": "Synthetic snapshot generation timestamp (ISO-8601 UTC)",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "2026-12-13T00:00:00Z",
+        "2026-12-13T00:00:00Z",
+        "2026-12-13T00:00:00Z",
+        "2026-12-13T00:00:00Z",
+        "2026-12-13T00:00:00Z"
+      ]
+    },
+    "entity_id": {
+      "dtype": "int64",
+      "expected_role": "Monitoring station entity identifier",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1800,
+      "examples": [
+        "1001",
+        "1002",
+        "1003",
+        "1004",
+        "1005"
+      ]
+    },
+    "related_entity_id": {
+      "dtype": "float64",
+      "expected_role": "Optional parent network identifier (nullable)",
+      "non_null_count": 0,
+      "null_count": 1800,
+      "null_percentage": 100.0,
+      "unique_count": 0,
+      "examples": []
+    },
+    "entity_name": {
+      "dtype": "str",
+      "expected_role": "Human-readable station name",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1217,
+      "examples": [
+        "Mexico City Air Monitor #01",
+        "Bengaluru Air Monitor #02",
+        "Chennai Air Monitor #03",
+        "Shanghai Air Monitor #04",
+        "Tokyo Air Monitor #05"
+      ]
+    },
+    "category": {
+      "dtype": "str",
+      "expected_role": "Country grouping dimension",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 14,
+      "examples": [
+        "mexico",
+        "india",
+        "india",
+        "china",
+        "japan"
+      ]
+    },
+    "subcategory": {
+      "dtype": "str",
+      "expected_role": "City grouping dimension",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 20,
+      "examples": [
+        "mexico_city",
+        "bengaluru",
+        "chennai",
+        "shanghai",
+        "tokyo"
+      ]
+    },
+    "status": {
+      "dtype": "str",
+      "expected_role": "EPA AQI severity category",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 5,
+      "examples": [
+        "unhealthy",
+        "unhealthy",
+        "unhealthy",
+        "unhealthy",
+        "good"
+      ]
+    },
+    "stage": {
+      "dtype": "str",
+      "expected_role": "Operational monitoring lifecycle stage",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "active_monitoring",
+        "active_monitoring",
+        "active_monitoring",
+        "active_monitoring",
+        "active_monitoring"
+      ]
+    },
+    "metric_name": {
+      "dtype": "str",
+      "expected_role": "Primary air-quality metric key (pm25)",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "pm25",
+        "pm25",
+        "pm25",
+        "pm25",
+        "pm25"
+      ]
+    },
+    "metric_value": {
+      "dtype": "float64",
+      "expected_role": "PM2.5 concentration numeric value",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1071,
+      "examples": [
+        "84.9",
+        "89.3",
+        "94.1",
+        "103.4",
+        "5.0"
+      ]
+    },
+    "metric_unit": {
+      "dtype": "str",
+      "expected_role": "Standardized concentration unit (ug/m3)",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "ug_m3",
+        "ug_m3",
+        "ug_m3",
+        "ug_m3",
+        "ug_m3"
+      ]
+    },
+    "text_value": {
+      "dtype": "str",
+      "expected_role": "Descriptive station advisory summary",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1800,
+      "examples": [
+        "Station in Mexico City, Mexico; AQI=Unhealthy; PM10=120.3 ug/m3; Est. exposed pop=315936",
+        "Station in Bengaluru, India; AQI=Unhealthy; PM10=137.8 ug/m3; Est. exposed pop=265427",
+        "Station in Chennai, India; AQI=Unhealthy; PM10=138.7 ug/m3; Est. exposed pop=61081",
+        "Station in Shanghai, China; AQI=Unhealthy; PM10=163.4 ug/m3; Est. exposed pop=142750",
+        "Station in Tokyo, Japan; AQI=Good; PM10=8.7 ug/m3; Est. exposed pop=290613"
+      ]
+    },
+    "latitude": {
+      "dtype": "float64",
+      "expected_role": "WGS84 station latitude",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1800,
+      "examples": [
+        "19.77088",
+        "12.9081",
+        "13.23254",
+        "31.23897",
+        "35.91663"
+      ]
+    },
+    "longitude": {
+      "dtype": "float64",
+      "expected_role": "WGS84 station longitude",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1799,
+      "examples": [
+        "-98.97336",
+        "77.71449",
+        "80.34573",
+        "121.7917",
+        "140.0731"
+      ]
+    },
+    "source_name": {
+      "dtype": "str",
+      "expected_role": "Generator/source provenance identifier",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "fetch_air_quality_generator",
+        "fetch_air_quality_generator",
+        "fetch_air_quality_generator",
+        "fetch_air_quality_generator",
+        "fetch_air_quality_generator"
+      ]
+    },
+    "source_record_id": {
+      "dtype": "int64",
+      "expected_role": "Original source station key",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1800,
+      "examples": [
+        "1001",
+        "1002",
+        "1003",
+        "1004",
+        "1005"
+      ]
+    },
+    "is_synthetic": {
+      "dtype": "bool",
+      "expected_role": "Synthetic data provenance flag",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "True",
+        "True",
+        "True",
+        "True",
+        "True"
+      ]
+    },
+    "data_version": {
+      "dtype": "str",
+      "expected_role": "Canonical dataset schema/package version",
+      "non_null_count": 1800,
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 1,
+      "examples": [
+        "1.0.0",
+        "1.0.0",
+        "1.0.0",
+        "1.0.0",
+        "1.0.0"
+      ]
+    }
+  }
+}

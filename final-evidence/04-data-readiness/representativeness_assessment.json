@@ -1,0 +1,40 @@
+{
+  "result": "PASS",
+  "data_version": "1.0.0",
+  "sampling_method": "full_population_retention_with_stratified_fallback",
+  "source_record_count": 1800,
+  "canonical_record_count": 1800,
+  "retention_rate_pct": 100.0,
+  "countries_represented": 14,
+  "cities_represented": 20,
+  "aqi_tiers_represented": 5,
+  "high_severity_records": 155,
+  "country_distribution": {
+    "india": 445,
+    "china": 183,
+    "united_states": 176,
+    "france": 100,
+    "united_arab_emirates": 99,
+    "germany": 98,
+    "mexico": 95,
+    "japan": 94,
+    "united_kingdom": 89,
+    "south_korea": 89,
+    "egypt": 87,
+    "brazil": 86,
+    "singapore": 80,
+    "australia": 79
+  },
+  "status_distribution": {
+    "unhealthy": 1015,
+    "unhealthy_for_sensitive_groups": 303,
+    "moderate": 241,
+    "very_unhealthy": 155,
+    "good": 86
+  },
+  "underrepresented_areas": [
+    "No longitudinal time history (single synthetic snapshot timestamp 2026-12-13T00:00:00+00:00)",
+    "No secondary pollutants (PM10, NO2, O3, SO2, CO) \u2014 only PM2.5 is modeled",
+    "Rural/background stations are underrepresented relative to 20 major urban centers"
+  ]
+}

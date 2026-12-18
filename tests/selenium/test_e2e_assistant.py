@@ -62,7 +62,14 @@ class TestAssistantE2E(unittest.TestCase):
         # 4. Open linked Evidence Drawer from assistant reference
         ev_btn = w.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="assistant-evidence-RES-0001"]')))
         ev_btn.click()
-        drawer = w.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="evidence-panel"]')))
+        def _wait_drawer_loaded(drv):
+            try:
+                el = drv.find_element(By.CSS_SELECTOR, '[data-testid="evidence-panel"]')
+                return el if "154.55" in el.text else False
+            except (NoSuchElementException, StaleElementReferenceException):
+                return False
+
+        drawer = w.until(_wait_drawer_loaded)
         self.assertIn("154.55", drawer.text)
         time.sleep(0.3)
         d.save_screenshot(str(SHOTS / "assistant_evidence_desktop.png"))

@@ -1,0 +1,45 @@
+{
+  "results_top_type": "list",
+  "items_count": 45,
+  "summary_result_count": 45,
+  "count_match": true,
+  "unique_result_ids": true,
+  "quality_statuses": [
+    "conditional",
+    "validated"
+  ],
+  "result_data_versions": [
+    "1.0.0"
+  ],
+  "result_method_versions": [
+    "1.0.0"
+  ],
+  "summary_data_version": "1.0.0",
+  "summary_method_version": "1.0.0",
+  "validation_result": "PASS",
+  "evidence_present_count": 45,
+  "limitations_present_count": 0,
+  "generated_at": "2026-12-18T02:46:33Z",
+  "generated_at_iso_valid": true,
+  "sample_item_keys": [
+    "data_version",
+    "entity_id",
+    "evidence",
+    "finding",
+    "generated_at",
+    "group_key",
+    "limitation",
+    "method_version",
+    "metric_name",
+    "period_end",
+    "period_start",
+    "priority_rank",
+    "quality_status",
+    "record_id",
+    "result_category",
+    "result_id",
+    "result_type",
+    "result_unit",
+    "result_value"
+  ]
+}

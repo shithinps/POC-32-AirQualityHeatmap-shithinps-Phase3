@@ -1,0 +1,24 @@
+WARM https://poc32-backend.onrender.com/api/health => HTTP 200
+WARM https://poc32-backend.onrender.com/api/intelligence/summary => HTTP 200
+WARM https://poc32-backend.onrender.com/api/intelligence/results/RES-0001 => HTTP 200
+WARM https://poc32-backend.onrender.com/api/assistant/health => HTTP 200
+WARM https://poc32-frontend.onrender.com/ => HTTP 200
+WARM https://poc32-frontend.onrender.com/data-intelligence => HTTP 200
+=== selenium-intelligence (APP_BASE_URL=https://poc32-frontend.onrender.com) RC=0 ===
+MOBILE_SCROLL_WIDTH=512
+BROWSER_SEVERE_LOGS=0
+
+.
+----------------------------------------------------------------------
+Ran 1 test in 21.244s
+
+OK
+=== selenium-assistant (APP_BASE_URL=https://poc32-frontend.onrender.com) RC=0 ===
+ASSISTANT_MOBILE_SCROLL_WIDTH=512
+ASSISTANT_BROWSER_SEVERE_LOGS=0
+
+.
+----------------------------------------------------------------------
+Ran 1 test in 13.576s
+
+OK

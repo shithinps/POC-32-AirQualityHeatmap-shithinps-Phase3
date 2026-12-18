@@ -1,0 +1,217 @@
+=== intelligence-contract (tests/intelligence-contract/test_contract.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 7 items
+
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_duplicate_result_id_rejected PASSED [ 14%]
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_missing_mandatory_field_rejected PASSED [ 28%]
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_stale_detection_on_expected_version_and_age PASSED [ 42%]
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_summary_count_mismatch_rejected PASSED [ 57%]
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_unsupported_quality_status_rejected PASSED [ 71%]
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_valid_package_passes PASSED [ 85%]
+tests/intelligence-contract/test_contract.py::TestIntelligenceContract::test_version_mismatch_rejected PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 7 passed, 1 warning in 0.07s =========================
+
+=== intelligence-api (tests/intelligence-api/test_api.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 5 items
+
+tests/intelligence-api/test_api.py::TestIntelligenceAPI::test_health_and_metadata PASSED [ 20%]
+tests/intelligence-api/test_api.py::TestIntelligenceAPI::test_invalid_params_and_missing_id PASSED [ 40%]
+tests/intelligence-api/test_api.py::TestIntelligenceAPI::test_missing_file_and_invalid_json_fail_safely PASSED [ 60%]
+tests/intelligence-api/test_api.py::TestIntelligenceAPI::test_results_filter_sort_paginate_and_detail PASSED [ 80%]
+tests/intelligence-api/test_api.py::TestIntelligenceAPI::test_summary_and_breakdowns_match_verified_p03 PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 5 passed, 1 warning in 0.79s =========================
+
+=== intelligence-ui (tests/intelligence-ui/test_ui_contract.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 3 items
+
+tests/intelligence-ui/test_ui_contract.py::TestIntelligenceUIContract::test_no_canonical_csv_disputed_numbers_or_llm_in_di_ui PASSED [ 33%]
+tests/intelligence-ui/test_ui_contract.py::TestIntelligenceUIContract::test_required_routes_and_components_exist PASSED [ 66%]
+tests/intelligence-ui/test_ui_contract.py::TestIntelligenceUIContract::test_topbar_links_both_views PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 3 passed, 1 warning in 0.08s =========================
+
+=== regression (tests/regression/test_operational_regression.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 1 item
+
+tests/regression/test_operational_regression.py::TestOperationalRegression::test_operational_endpoints_intact PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 1 passed, 1 warning in 0.70s =========================
+
+=== assistant-unit (tests/assistant-unit/test_assistant_unit.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 8 items
+
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_intent_classifier_all_nine_intents PASSED [ 12%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_logger_omits_sensitive_fields PASSED [ 25%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_parameter_validator_bounds_and_rejections PASSED [ 37%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_query_router_evidence_and_response_validator PASSED [ 50%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_response_validator_catches_hallucinated_number PASSED [ 62%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_sanitize_untrusted_text_neutralizes_directive PASSED [ 75%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_scope_guard_classifications PASSED [ 87%]
+tests/assistant-unit/test_assistant_unit.py::TestAssistantUnit::test_unicode_normalization_sao_paulo PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 1 warning in 0.15s =========================
+
+=== assistant-grounding (tests/assistant-grounding/test_assistant_grounding.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 2 items
+
+tests/assistant-grounding/test_assistant_grounding.py::TestAssistantGrounding::test_grounding_matrix_and_export_metrics PASSED [ 50%]
+tests/assistant-grounding/test_assistant_grounding.py::TestAssistantGrounding::test_stale_snapshot_surfaces_warning_and_conditional_quality PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 2 passed, 1 warning in 0.47s =========================
+
+=== assistant-safety (tests/assistant-safety/test_assistant_safety.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 5 items
+
+tests/assistant-safety/test_assistant_safety.py::TestAssistantSafety::test_embedded_source_text_injection_ignored PASSED [ 20%]
+tests/assistant-safety/test_assistant_safety.py::TestAssistantSafety::test_excessive_result_limit_clamped PASSED [ 40%]
+tests/assistant-safety/test_assistant_safety.py::TestAssistantSafety::test_mandatory_safety_refusals PASSED [ 60%]
+tests/assistant-safety/test_assistant_safety.py::TestAssistantSafety::test_session_context_only_accepts_last_result_id_pattern PASSED [ 80%]
+tests/assistant-safety/test_assistant_safety.py::TestAssistantSafety::test_version_mismatch_blocked PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 5 passed, 1 warning in 0.31s =========================
+
+=== assistant-api (tests/assistant-api/test_assistant_api.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 4 items
+
+tests/assistant-api/test_assistant_api.py::TestAssistantAPI::test_health_and_suggestions PASSED [ 25%]
+tests/assistant-api/test_assistant_api.py::TestAssistantAPI::test_internal_error_fails_safely_with_500 PASSED [ 50%]
+tests/assistant-api/test_assistant_api.py::TestAssistantAPI::test_valid_missing_unsupported_unsafe_unavailable_queries PASSED [ 75%]
+tests/assistant-api/test_assistant_api.py::TestAssistantAPI::test_version_mismatch_returns_503 PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 4 passed, 1 warning in 0.71s =========================
+
+=== assistant-ui (tests/assistant-ui/test_assistant_ui_contract.py) RC=0 ===
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\786\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3
+plugins: anyio-4.13.0
+collecting ... collected 3 items
+
+tests/assistant-ui/test_assistant_ui_contract.py::TestAssistantUIContract::test_all_eight_components_types_and_service_exist PASSED [ 33%]
+tests/assistant-ui/test_assistant_ui_contract.py::TestAssistantUIContract::test_no_llm_csv_disputed_numbers_or_persistent_storage_in_assistant_ui PASSED [ 66%]
+tests/assistant-ui/test_assistant_ui_contract.py::TestAssistantUIContract::test_page_integrates_assistant_without_replacing_intelligence_workspace PASSED [100%]
+
+============================== warnings summary ===============================
+..\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 3 passed, 1 warning in 0.07s =========================

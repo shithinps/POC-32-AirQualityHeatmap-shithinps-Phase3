@@ -1,0 +1,95 @@
+=== CONFIG UPDATES ===
+Wrote .env.example, frontend/.env.example, Dockerfile
+
+=== ABS_PATH_SCAN ===
+(none)
+
+=== SECRET_PATTERN_SCAN ===
+(none)
+
+=== FRONTEND_STATIC_JSON_REFS ===
+(none)
+
+=== BACKEND_DOCKER_BUILD (rc=0) ===
+ idna-3.11 numpy-2.4.3 pandas-3.0.1 pydantic-2.12.5 pydantic_core-2.41.5 python-dateutil-2.9.0.post0 python-dotenv-1.2.2 requests-2.33.0 six-1.17.0 starlette-1.0.0 typing-inspection-0.4.2 typing_extensions-4.15.0 tzdata-2025.3 urllib3-2.6.3 uvicorn-0.42.0
+#8 118.7 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#8 119.1 
+#8 119.1 [notice] A new release of pip is available: 24.0 -> 26.3.1
+#8 119.1 [notice] To update, run: pip install --upgrade pip
+#8 DONE 119.9s
+
+#9 [5/5] COPY . .
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 6.0s done
+#10 exporting manifest sha256:b76834c2c0d1d321bf21b2a0306850591454356f1d66c856d426cecedd5a074e 0.0s done
+#10 exporting config sha256:519deec7bb28c7604963544b888384d1ad831a02ebf3842acabab0b2d5f1306b 0.0s done
+#10 exporting attestation manifest sha256:8d3892cf1145aa080cb410b6bd61a6c5d99520f3fc8715d2c6e4e5fef41c4ebe 0.0s done
+#10 exporting manifest list sha256:348f273559bace728d1f45e21b9e59bf62f3c9c150e4d0a2063048504464585e 0.0s done
+#10 naming to docker.io/library/poc32-backend-test:latest done
+#10 unpacking to docker.io/library/poc32-backend-test:latest
+#10 unpacking to docker.io/library/poc32-backend-test:latest 3.1s done
+#10 DONE 9.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/pes0ktah13kxs4n3hlvyfq44a
+
+
+=== FRONTEND_DOCKER_BUILD (rc=0) ===
+          20.2 kB         132 kB
+#10 29.44 + First Load JS shared by all            106 kB
+#10 29.44   ├ chunks/4bd1b696-d120968f92a06ba2.js  52.9 kB
+#10 29.44   ├ chunks/517-c3d7ebf7f89deb58.js       50.5 kB
+#10 29.44   └ other shared chunks (total)          2.46 kB
+#10 29.44 
+#10 29.44 
+#10 29.44 ○  (Static)  prerendered as static content
+#10 29.44 
+#10 DONE 29.5s
+
+#11 [runner 3/6] COPY --from=builder /app/package*.json ./
+#11 DONE 0.2s
+
+#12 [runner 4/6] COPY --from=builder /app/.next ./.next
+#12 DONE 0.1s
+
+#13 [runner 5/6] COPY --from=builder /app/public ./public
+#13 DONE 0.0s
+
+#14 [runner 6/6] COPY --from=builder /app/node_modules ./node_modules
+#14 DONE 1.8s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 14.8s done
+#15 exporting manifest sha256:1039a7b7082d2f9e7452a26cffeac4aecec682ecab621ff0e908c460bdccadb4 0.0s done
+#15 exporting config sha256:0dbd3c95afa3ae3df40f436d1e088e90a23ba813202814021383c058cd14e0bc done
+#15 exporting attestation manifest sha256:bf49f9514362cdf495e306611c078c6338a9f24c98692bfb5d1317dd8f6dddc0 0.0s done
+#15 exporting manifest list sha256:93baf0c968dc9a546f46dce4f972b0f3cb3361ecd0a4d8568fb6e391004686c8 0.0s done
+#15 naming to docker.io/library/poc32-frontend-test:latest done
+#15 unpacking to docker.io/library/poc32-frontend-test:latest
+#15 unpacking to docker.io/library/poc32-frontend-test:latest 4.0s done
+#15 DONE 18.9s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/m33adep53agrb4a3u3uczrdjg
+
+
+=== IMAGE_SIZES ===
+poc32-frontend-test:latest 894MB
+poc32-backend-test:latest 440MB
+
+=== BACKEND_CONTAINER_SMOKE ===
+/api/health => 200 | {"status":"ok","service":"PoC-32 Air Quality Heatmap"}
+/api/stats => 200 | {"total_stations":1800,"avg_pm25":78.7,"total_population_exposed":328324397,"category_distribution":{"Unhealthy":1015,"Good":86,"M
+/api/intelligence/summary => 200 | {"metadata":{"project_id":"POC-32","project_title":"Air Quality Heatmap","approved_track":"Track A — Comparative Intelligence","da
+/api/assistant/health => 200 | {"status":"ok","mode":"A","mode_label":"Deterministic Guided Assistant","llm_enabled":false,"suitability_result":"DETERMINISTIC AS
+/api/assistant/suggestions => 200 | {"mode":"Deterministic Guided Assistant","llm_enabled":false,"approved_track":"Track A — Comparative Intelligence","data_version":
+.env in container => CLEAN
+
+=== BACKEND_CONTAINER_LOGS ===
+INFO:     172.17.0.1:36554 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36568 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36572 - "GET /api/intelligence/summary HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36578 - "GET /api/assistant/health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:36580 - "GET /api/assistant/suggestions HTTP/1.1" 200 OK

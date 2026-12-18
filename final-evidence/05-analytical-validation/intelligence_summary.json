@@ -1,0 +1,39 @@
+{
+  "project_id": "POC-32",
+  "project_title": "Air Quality Heatmap",
+  "approved_track": "Track A — Comparative Intelligence",
+  "primary_analytical_question": "How do observed synthetic PM2.5 concentrations and EPA AQI category distributions compare across the 14 countries, 20 cities, and 1800 monitoring stations in the canonical snapshot?",
+  "decision_to_be_supported": "Provide structured cross-country, cross-city, and station-level comparative benchmarking of synthetic PM2.5 distributions and AQI severity tiers for analytical review (explicitly framed as synthetic snapshot comparisons rather than real-world public-health advisories or physical mitigation allocation).",
+  "data_version": "1.0.0",
+  "method_version": "1.0.0",
+  "result_count": 45,
+  "key_findings": [
+    "Country disparity: egypt leads all 14 countries at mean 154.55 ug_m3 (median 156.6 ug_m3, n=87), whereas australia is lowest at mean 26.65 ug_m3 (median 23.7 ug_m3, n=79) — a 127.9 ug_m3 spread.",
+    "City disparity: new_delhi (india) ranks #1 of 20 cities at mean 185.65 ug_m3 (n=84), while sydney (australia) ranks #20 at mean 26.65 ug_m3 (n=79).",
+    "AQI severity distribution: 'unhealthy' is the modal category with 1015/1,800 stations (56.39%), followed by 'unhealthy_for_sensitive_groups' (303, 16.83%), 'moderate' (241, 13.39%), 'very_unhealthy' (155, 8.61%), and 'good' (86, 4.78%); 'hazardous' has 0 stations."
+  ],
+  "priority_items": [
+    {
+      "group_key": "country:egypt",
+      "rank": 1,
+      "mean_pm25": 154.55,
+      "record_count": 87,
+      "reason": "Highest country-level synthetic PM2.5 mean and very_unhealthy concentration."
+    },
+    {
+      "group_key": "city:new_delhi",
+      "rank": 1,
+      "mean_pm25": 185.65,
+      "record_count": 84,
+      "reason": "Highest city-level synthetic PM2.5 mean across all 20 urban centers."
+    }
+  ],
+  "validation_result": "PASS",
+  "important_limitations": [
+    "All 1,800 records are synthetic (is_synthetic=True, data_version=1.0.0) and must not be presented as actual current air quality or real-world public-health advisories.",
+    "Single cross-sectional snapshot (observed_at=2026-12-13T00:00:00Z) with no longitudinal time series or forecasting capability.",
+    "Country sample sizes are unequal (india n=445 across 7 cities vs single-city countries n=79–100), so total PM2.5 mass reflects station count as well as intensity.",
+    "Only PM2.5 (ug_m3) is included; co-pollutants (PM10, NO2, O3, SO2, CO) and meteorological covariates are absent."
+  ],
+  "generated_at": "2026-12-18T02:46:33Z"
+}

@@ -35,5 +35,5 @@
     "Country sample sizes are unequal (india n=445 across 7 cities vs single-city countries n=79–100), so total PM2.5 mass reflects station count as well as intensity.",
     "Only PM2.5 (ug_m3) is included; co-pollutants (PM10, NO2, O3, SO2, CO) and meteorological covariates are absent."
   ],
-  "generated_at": "2026-12-17T02:23:38Z"
+  "generated_at": "2026-12-18T02:46:33Z"
 }

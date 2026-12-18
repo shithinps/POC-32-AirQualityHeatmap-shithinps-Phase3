@@ -1,0 +1,8 @@
+[data-science/scripts/run_analytical_track.py] RC=0
+Track A executed successfully: 45 structured results generated.
+
+[data-science/scripts/validate_analytical_track.py] RC=0
+Validation: PASS | Narrative errors: 0 | Weak cases: 5
+
+[data-science/scripts/export_intelligence_results.py] RC=0
+Exported 45 results to data-science\outputs\intelligence_results.json and summary to data-science\outputs\intelligence_summary.json.

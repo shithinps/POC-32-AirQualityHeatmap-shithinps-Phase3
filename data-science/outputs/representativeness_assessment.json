@@ -31,5 +31,10 @@
     "moderate": 241,
     "very_unhealthy": 155,
     "good": 86
-  }
+  },
+  "underrepresented_areas": [
+    "No longitudinal time history (single synthetic snapshot timestamp 2026-12-13T00:00:00+00:00)",
+    "No secondary pollutants (PM10, NO2, O3, SO2, CO) \u2014 only PM2.5 is modeled",
+    "Rural/background stations are underrepresented relative to 20 major urban centers"
+  ]
 }

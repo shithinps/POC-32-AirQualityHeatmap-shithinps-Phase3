@@ -1,0 +1,18 @@
+[data-science/scripts/profile_canonical_data.py] RC=0
+Profile generated successfully.
+C:\Users\786\POC-32-AirQualityHeatmap-shithinps-Phase3\data-science\scripts\profile_canonical_data.py:101: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  "unique_months": int(dates.dt.to_period("M").nunique()),
+
+[data-science/scripts/assess_data_quality.py] RC=1
+
+Traceback (most recent call last):
+  File "C:\Users\786\AppData\Local\Programs\Python\Python314\Lib\site-packages\pandas\core\indexes\base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in
+
+[data-science/scripts/assess_representativeness.py] RC=0
+Representativeness assessment generated successfully.
+
+[data-science/scripts/assess_analytical_readiness.py] RC=0
+Archetype and analytical readiness reports generated successfully.

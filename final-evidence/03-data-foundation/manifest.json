@@ -1,0 +1,23 @@
+{
+  "project_id": "POC-32",
+  "project_title": "Air Quality Heatmap",
+  "data_version": "1.0.0",
+  "canonical_file": "data/canonical/intelligence_data.csv",
+  "published_file": "data/published/intelligence_data.json",
+  "source_type": "synthetic",
+  "source_names": [
+    "fetch_air_quality_generator"
+  ],
+  "is_sampled": false,
+  "sampling_method": "full_population_retention_with_stratified_fallback",
+  "random_seed": 42,
+  "original_record_count": 1800,
+  "sample_record_count": 1800,
+  "canonical_record_count": 1800,
+  "canonical_column_count": 20,
+  "source_sample_size_mb": 0.1938,
+  "canonical_file_size_mb": 0.502,
+  "published_file_size_mb": 1.0133,
+  "contains_synthetic_data": true,
+  "contains_personal_data": false
+}

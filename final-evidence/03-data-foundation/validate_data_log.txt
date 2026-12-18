@@ -1,0 +1,2 @@
+[scripts/data_pipeline/validate_data.py] RC=0
+Canonical data validation passed (PASS)
